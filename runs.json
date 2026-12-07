@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-06T16:25:27Z",
+  "generated_at": "2026-12-07T20:49:38Z",
   "runs": [
+    {
+      "run_id": "20261207T204937Z-8cf66b20",
+      "started_at": "2026-12-07T20:49:37Z",
+      "finished_at": "2026-12-07T20:49:38Z",
+      "status": "success",
+      "fetched": 2411,
+      "new_count": 512,
+      "updated_count": 55,
+      "unchanged_count": 1844,
+      "rejected_count": 0,
+      "duration_ms": 968,
+      "message": "ok",
+      "is_bootstrap": 0
+    },
     {
       "run_id": "20261206T162526Z-50b65446",
       "started_at": "2026-12-06T16:25:26Z",
