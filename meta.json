@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09T22:30:28Z",
-  "total_events": 8025,
+  "generated_at": "2026-12-11T00:16:13Z",
+  "total_events": 8455,
   "rejected_last_run": 2,
-  "last_success_at": "2026-12-09T22:30:27Z",
+  "last_success_at": "2026-12-11T00:16:13Z",
   "last_run": {
-    "run_id": "20261209T223027Z-97eb0c21",
-    "started_at": "2026-12-09T22:30:27Z",
-    "finished_at": "2026-12-09T22:30:27Z",
+    "run_id": "20261211T001612Z-d005824e",
+    "started_at": "2026-12-11T00:16:12Z",
+    "finished_at": "2026-12-11T00:16:13Z",
     "status": "success",
-    "fetched": 2537,
-    "new_count": 530,
-    "updated_count": 94,
-    "unchanged_count": 1911,
+    "fetched": 2582,
+    "new_count": 430,
+    "updated_count": 128,
+    "unchanged_count": 2022,
     "rejected_count": 2,
-    "duration_ms": 601,
+    "duration_ms": 820,
     "message": "ok",
     "is_bootstrap": 0
   },
@@ -99,46 +99,54 @@
     },
     {
       "date": "2026-12-06",
-      "count": 357
+      "count": 392
     },
     {
       "date": "2026-12-07",
-      "count": 377
+      "count": 381
     },
     {
       "date": "2026-12-08",
-      "count": 327
+      "count": 365
     },
     {
       "date": "2026-12-09",
-      "count": 231
+      "count": 337
+    },
+    {
+      "date": "2026-12-10",
+      "count": 245
+    },
+    {
+      "date": "2026-12-11",
+      "count": 2
     }
   ],
   "magnitude_distribution": [
     {
       "bucket": "<2",
-      "count": 5111
+      "count": 5402
     },
     {
       "bucket": "2-3",
-      "count": 1658
+      "count": 1734
     },
     {
       "bucket": "3-4",
-      "count": 634
+      "count": 677
     },
     {
       "bucket": "4-5",
-      "count": 492
+      "count": 509
     },
     {
       "bucket": "5+",
-      "count": 130
+      "count": 133
     }
   ],
   "quality": {
-    "events_with_coords": 8025,
-    "events_with_magnitude": 8025,
+    "events_with_coords": 8455,
+    "events_with_magnitude": 8455,
     "max_magnitude": 7.4,
     "min_magnitude": -1.33
   },
