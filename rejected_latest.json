@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T00:34:23Z",
+  "generated_at": "2026-12-12T23:10:09Z",
   "rejected": [
     {
-      "index": 981,
+      "index": 1173,
       "event_id": "us6000uh1u",
       "reason": "magnitude is null (excluded from analytical set)"
     },
     {
-      "index": 1021,
+      "index": 1213,
       "event_id": "us6000uh4x",
       "reason": "magnitude is null (excluded from analytical set)"
     }
