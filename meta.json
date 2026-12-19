@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18T13:57:25Z",
-  "total_events": 10831,
+  "generated_at": "2026-12-19T13:17:56Z",
+  "total_events": 11127,
   "rejected_last_run": 0,
-  "last_success_at": "2026-12-18T13:57:25Z",
+  "last_success_at": "2026-12-19T13:17:56Z",
   "last_run": {
-    "run_id": "20261218T135724Z-45f51e02",
-    "started_at": "2026-12-18T13:57:24Z",
-    "finished_at": "2026-12-18T13:57:25Z",
+    "run_id": "20261219T131756Z-eac25db3",
+    "started_at": "2026-12-19T13:17:56Z",
+    "finished_at": "2026-12-19T13:17:56Z",
     "status": "success",
-    "fetched": 1954,
-    "new_count": 259,
-    "updated_count": 126,
-    "unchanged_count": 1569,
+    "fetched": 1965,
+    "new_count": 296,
+    "updated_count": 67,
+    "unchanged_count": 1602,
     "rejected_count": 0,
-    "duration_ms": 594,
+    "duration_ms": 666,
     "message": "ok",
     "is_bootstrap": 0
   },
@@ -131,50 +131,54 @@
     },
     {
       "date": "2026-12-14",
-      "count": 322
+      "count": 324
     },
     {
       "date": "2026-12-15",
-      "count": 318
+      "count": 356
     },
     {
       "date": "2026-12-16",
-      "count": 245
+      "count": 246
     },
     {
       "date": "2026-12-17",
-      "count": 238
+      "count": 252
     },
     {
       "date": "2026-12-18",
-      "count": 88
+      "count": 216
+    },
+    {
+      "date": "2026-12-19",
+      "count": 113
     }
   ],
   "magnitude_distribution": [
     {
       "bucket": "<2",
-      "count": 6854
+      "count": 7027
     },
     {
       "bucket": "2-3",
-      "count": 2305
+      "count": 2372
     },
     {
       "bucket": "3-4",
-      "count": 854
+      "count": 885
     },
     {
       "bucket": "4-5",
-      "count": 649
+      "count": 666
     },
     {
       "bucket": "5+",
-      "count": 169
+      "count": 177
     }
   ],
   "quality": {
-    "events_with_coords": 10831,
-    "events_with_magnitude": 10831,
+    "events_with_coords": 11127,
+    "events_with_magnitude": 11127,
     "max_magnitude": 7.4,
     "min_magnitude": -1.33
   },
