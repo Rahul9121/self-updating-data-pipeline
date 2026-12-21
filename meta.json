@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-20T13:27:30Z",
-  "total_events": 11364,
+  "generated_at": "2026-12-21T16:55:10Z",
+  "total_events": 11684,
   "rejected_last_run": 0,
-  "last_success_at": "2026-12-20T13:27:30Z",
+  "last_success_at": "2026-12-21T16:55:10Z",
   "last_run": {
-    "run_id": "20261220T132730Z-44d7beaa",
-    "started_at": "2026-12-20T13:27:30Z",
-    "finished_at": "2026-12-20T13:27:30Z",
+    "run_id": "20261221T165509Z-9f44a1b3",
+    "started_at": "2026-12-21T16:55:09Z",
+    "finished_at": "2026-12-21T16:55:10Z",
     "status": "success",
-    "fetched": 1856,
-    "new_count": 237,
-    "updated_count": 19,
-    "unchanged_count": 1600,
+    "fetched": 1800,
+    "new_count": 320,
+    "updated_count": 126,
+    "unchanged_count": 1354,
     "rejected_count": 0,
-    "duration_ms": 387,
+    "duration_ms": 669,
     "message": "ok",
     "is_bootstrap": 0
   },
@@ -131,58 +131,62 @@
     },
     {
       "date": "2026-12-14",
-      "count": 327
+      "count": 328
     },
     {
       "date": "2026-12-15",
-      "count": 356
+      "count": 359
     },
     {
       "date": "2026-12-16",
-      "count": 249
+      "count": 251
     },
     {
       "date": "2026-12-17",
-      "count": 252
+      "count": 280
     },
     {
       "date": "2026-12-18",
-      "count": 219
+      "count": 225
     },
     {
       "date": "2026-12-19",
-      "count": 217
+      "count": 248
     },
     {
       "date": "2026-12-20",
-      "count": 124
+      "count": 232
+    },
+    {
+      "date": "2026-12-21",
+      "count": 141
     }
   ],
   "magnitude_distribution": [
     {
       "bucket": "<2",
-      "count": 7169
+      "count": 7358
     },
     {
       "bucket": "2-3",
-      "count": 2421
+      "count": 2511
     },
     {
       "bucket": "3-4",
-      "count": 901
+      "count": 923
     },
     {
       "bucket": "4-5",
-      "count": 693
+      "count": 709
     },
     {
       "bucket": "5+",
-      "count": 180
+      "count": 183
     }
   ],
   "quality": {
-    "events_with_coords": 11364,
-    "events_with_magnitude": 11364,
+    "events_with_coords": 11684,
+    "events_with_magnitude": 11684,
     "max_magnitude": 7.4,
     "min_magnitude": -1.33
   },
