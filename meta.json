@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T14:56:18Z",
-  "total_events": 12309,
+  "generated_at": "2026-12-24T14:53:34Z",
+  "total_events": 12646,
   "rejected_last_run": 0,
-  "last_success_at": "2026-12-23T14:56:18Z",
+  "last_success_at": "2026-12-24T14:53:34Z",
   "last_run": {
-    "run_id": "20261223T145617Z-85247043",
-    "started_at": "2026-12-23T14:56:17Z",
-    "finished_at": "2026-12-23T14:56:18Z",
+    "run_id": "20261224T145333Z-de8d6348",
+    "started_at": "2026-12-24T14:53:33Z",
+    "finished_at": "2026-12-24T14:53:34Z",
     "status": "success",
-    "fetched": 1795,
-    "new_count": 304,
-    "updated_count": 46,
-    "unchanged_count": 1445,
+    "fetched": 1823,
+    "new_count": 337,
+    "updated_count": 94,
+    "unchanged_count": 1392,
     "rejected_count": 0,
-    "duration_ms": 740,
+    "duration_ms": 638,
     "message": "ok",
     "is_bootstrap": 0
   },
@@ -155,7 +155,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 295
+      "count": 311
     },
     {
       "date": "2026-12-21",
@@ -163,38 +163,42 @@
     },
     {
       "date": "2026-12-22",
-      "count": 194
+      "count": 251
     },
     {
       "date": "2026-12-23",
-      "count": 161
+      "count": 287
+    },
+    {
+      "date": "2026-12-24",
+      "count": 138
     }
   ],
   "magnitude_distribution": [
     {
       "bucket": "<2",
-      "count": 7762
+      "count": 7938
     },
     {
       "bucket": "2-3",
-      "count": 2664
+      "count": 2775
     },
     {
       "bucket": "3-4",
-      "count": 954
+      "count": 978
     },
     {
       "bucket": "4-5",
-      "count": 740
+      "count": 758
     },
     {
       "bucket": "5+",
-      "count": 189
+      "count": 197
     }
   ],
   "quality": {
-    "events_with_coords": 12309,
-    "events_with_magnitude": 12309,
+    "events_with_coords": 12646,
+    "events_with_magnitude": 12646,
     "max_magnitude": 7.4,
     "min_magnitude": -1.33
   },
