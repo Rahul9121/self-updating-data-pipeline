@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-27T14:37:52Z",
-  "total_events": 13448,
+  "generated_at": "2026-12-28T17:53:28Z",
+  "total_events": 13780,
   "rejected_last_run": 0,
-  "last_success_at": "2026-12-27T14:37:51Z",
+  "last_success_at": "2026-12-28T17:53:28Z",
   "last_run": {
-    "run_id": "20261227T143751Z-6f0f5e28",
-    "started_at": "2026-12-27T14:37:51Z",
-    "finished_at": "2026-12-27T14:37:51Z",
+    "run_id": "20261228T175327Z-128f1ba8",
+    "started_at": "2026-12-28T17:53:27Z",
+    "finished_at": "2026-12-28T17:53:28Z",
     "status": "success",
-    "fetched": 1820,
-    "new_count": 283,
-    "updated_count": 87,
-    "unchanged_count": 1450,
+    "fetched": 1836,
+    "new_count": 332,
+    "updated_count": 84,
+    "unchanged_count": 1420,
     "rejected_count": 0,
-    "duration_ms": 465,
+    "duration_ms": 585,
     "message": "ok",
     "is_bootstrap": 0
   },
@@ -159,58 +159,62 @@
     },
     {
       "date": "2026-12-21",
-      "count": 265
-    },
-    {
-      "date": "2026-12-22",
-      "count": 251
-    },
-    {
-      "date": "2026-12-23",
-      "count": 315
-    },
-    {
-      "date": "2026-12-24",
       "count": 266
     },
     {
+      "date": "2026-12-22",
+      "count": 257
+    },
+    {
+      "date": "2026-12-23",
+      "count": 331
+    },
+    {
+      "date": "2026-12-24",
+      "count": 280
+    },
+    {
       "date": "2026-12-25",
-      "count": 264
+      "count": 276
     },
     {
       "date": "2026-12-26",
-      "count": 237
+      "count": 243
     },
     {
       "date": "2026-12-27",
-      "count": 143
+      "count": 254
+    },
+    {
+      "date": "2026-12-28",
+      "count": 166
     }
   ],
   "magnitude_distribution": [
     {
       "bucket": "<2",
-      "count": 8418
+      "count": 8625
     },
     {
       "bucket": "2-3",
-      "count": 2991
+      "count": 3074
     },
     {
       "bucket": "3-4",
-      "count": 1023
+      "count": 1037
     },
     {
       "bucket": "4-5",
-      "count": 804
+      "count": 824
     },
     {
       "bucket": "5+",
-      "count": 212
+      "count": 220
     }
   ],
   "quality": {
-    "events_with_coords": 13448,
-    "events_with_magnitude": 13448,
+    "events_with_coords": 13780,
+    "events_with_magnitude": 13780,
     "max_magnitude": 7.4,
     "min_magnitude": -1.33
   },
